@@ -1,0 +1,12 @@
+<svg width="1600" height="1200" viewBox="0 0 1600 1200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="1200" fill="#EEE4D4"/>
+  <rect x="0" y="0" width="1600" height="260" fill="#30473A"/>
+  <rect x="160" y="268" width="1280" height="772" rx="48" fill="#F7F2EA"/>
+  <circle cx="800" cy="640" r="274" fill="#1F332A"/>
+  <circle cx="800" cy="640" r="196" fill="#587460"/>
+  <circle cx="800" cy="640" r="118" fill="#B28A52"/>
+  <circle cx="612" cy="480" r="34" fill="#EEE4D4"/>
+  <circle cx="988" cy="820" r="34" fill="#EEE4D4"/>
+  <text x="240" y="946" fill="#1F332A" font-family="Georgia, serif" font-size="68" font-weight="700">Chef's table</text>
+  <text x="240" y="1000" fill="#30473A" font-family="Arial, sans-serif" font-size="28">Replace with dining room photography when a client is ready</text>
+</svg>

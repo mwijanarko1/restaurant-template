@@ -1,0 +1,325 @@
+@import "tailwindcss";
+
+/* Brand tokens — placeholder palette for the reusable restaurant starter */
+:root {
+  --font-address: Georgia, "Times New Roman", Times, serif;
+  --brand-crimson: #587460;
+  --brand-oxblood: #30473a;
+  --brand-maroon: #1f332a;
+  --brand-gold: #b28a52;
+  --brand-gold-muted: #c6a16d;
+  --brand-cream-arc: #eee4d4;
+  --brand-cream-page: #f7f2ea;
+  --brand-tertiary: #ede3d2;
+  --brand-charcoal: #18211d;
+  --brand-address-text: #f4ecde;
+  --brand-shadow: #15211b;
+  --brand-menu-page: #f8f1e8;
+  --brand-menu-surface: #efe5d8;
+}
+
+/* Subtle woven texture for the reusable starter */
+.batik-bg {
+  background-color: var(--brand-maroon);
+  background-image:
+    linear-gradient(
+      180deg,
+      rgb(21 33 27 / 0.54) 0%,
+      rgb(48 71 58 / 0.12) 50%,
+      rgb(21 33 27 / 0.42) 100%
+    ),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96' viewBox='0 0 96 96'%3E%3Cg fill='%23ffffff' fill-opacity='0.045'%3E%3Cpath d='M12 24h72v4H12z'/%3E%3Cpath d='M12 48h72v4H12z'/%3E%3Cpath d='M12 72h72v4H12z'/%3E%3Cpath d='M24 12v72h4V12z'/%3E%3Cpath d='M48 12v72h4V12z'/%3E%3Cpath d='M72 12v72h4V12z'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: auto, 96px 96px;
+}
+
+/* Deeper texture + soft grain */
+.batik-bg-heavy {
+  background-color: var(--brand-maroon);
+  background-image:
+    radial-gradient(ellipse 120% 80% at 10% 20%, rgb(178 138 82 / 0.08) 0%, transparent 45%),
+    radial-gradient(ellipse 90% 70% at 90% 75%, rgb(31 51 42 / 0.35) 0%, transparent 50%),
+    linear-gradient(
+      165deg,
+      rgb(21 33 27 / 0.52) 0%,
+      rgb(48 71 58 / 0.16) 42%,
+      rgb(21 33 27 / 0.44) 100%
+    ),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='120' height='120' filter='url(%23n)' opacity='0.07'/%3E%3C/svg%3E"),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96' viewBox='0 0 96 96'%3E%3Cg fill='%23ffffff' fill-opacity='0.035'%3E%3Cpath d='M12 24h72v4H12z'/%3E%3Cpath d='M12 48h72v4H12z'/%3E%3Cpath d='M12 72h72v4H12z'/%3E%3Cpath d='M24 12v72h4V12z'/%3E%3Cpath d='M48 12v72h4V12z'/%3E%3Cpath d='M72 12v72h4V12z'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: auto, auto, auto, 120px 120px, 96px 96px;
+}
+
+/* Tailwind CSS v4 customizations */
+@theme {
+  --color-brand-crimson: #587460;
+  --color-brand-oxblood: #30473a;
+  --color-brand-maroon: #1f332a;
+  --color-brand-gold: #b28a52;
+  --color-brand-cream: #eee4d4;
+  --color-brand-cream-page: #f7f2ea;
+  --color-brand-tertiary: #ede3d2;
+  --color-brand-charcoal: #18211d;
+  --color-brand-address: #f4ecde;
+  --color-brand-shadow: #15211b;
+  --color-brand-menu-page: #f8f1e8;
+  --color-brand-menu-surface: #efe5d8;
+  --typography-font-size: 1rem;
+  --typography-line-height: 1.75;
+  --typography-font-weight: 400;
+  --typography-color: #374151;
+
+  --typography-h1-font-size: 2.25rem;
+  --typography-h1-font-weight: 800;
+  --typography-h1-line-height: 2.5rem;
+  --typography-h1-margin-top: 0;
+  --typography-h1-margin-bottom: 2rem;
+  --typography-h1-color: #111827;
+
+  --typography-h2-font-size: 1.875rem;
+  --typography-h2-font-weight: 700;
+  --typography-h2-line-height: 2.25rem;
+  --typography-h2-margin-top: 3rem;
+  --typography-h2-margin-bottom: 1.5rem;
+  --typography-h2-color: #111827;
+
+  --typography-h3-font-size: 1.5rem;
+  --typography-h3-font-weight: 600;
+  --typography-h3-line-height: 2rem;
+  --typography-h3-margin-top: 2.5rem;
+  --typography-h3-margin-bottom: 1rem;
+  --typography-h3-color: #111827;
+
+  --typography-h4-font-size: 1.25rem;
+  --typography-h4-font-weight: 600;
+  --typography-h4-line-height: 1.75rem;
+  --typography-h4-margin-top: 2rem;
+  --typography-h4-margin-bottom: 0.75rem;
+  --typography-h4-color: #111827;
+
+  --typography-p-margin-top: 1.25rem;
+  --typography-p-margin-bottom: 1.25rem;
+
+  --typography-a-color: #4f46e5;
+  --typography-a-text-decoration: underline;
+  --typography-a-text-decoration-thickness: 1px;
+  --typography-a-text-underline-offset: 2px;
+
+  --typography-a-hover-color: #4338ca;
+
+  --typography-ul-margin-top: 1.25rem;
+  --typography-ul-margin-bottom: 1.25rem;
+  --typography-ul-padding-left: 1.5rem;
+  --typography-ul-list-style-type: disc;
+
+  --typography-ol-margin-top: 1.25rem;
+  --typography-ol-margin-bottom: 1.25rem;
+  --typography-ol-padding-left: 1.5rem;
+  --typography-ol-list-style-type: decimal;
+
+  --typography-li-margin-top: 0.25rem;
+  --typography-li-margin-bottom: 0.25rem;
+
+  --typography-blockquote-border-left-width: 4px;
+  --typography-blockquote-border-left-color: #e5e7eb;
+  --typography-blockquote-padding-left: 1rem;
+  --typography-blockquote-font-style: italic;
+  --typography-blockquote-color: #4b5563;
+  --typography-blockquote-margin-top: 1.5rem;
+  --typography-blockquote-margin-bottom: 1.5rem;
+
+  --typography-code-color: #ef4444;
+  --typography-code-font-weight: 400;
+  --typography-code-background-color: #f3f4f6;
+  --typography-code-padding: 0.2em 0.4em;
+  --typography-code-border-radius: 0.25rem;
+}
+
+@utility animation-delay-2000 {
+  animation-delay: 2s;
+}
+
+@utility animation-delay-4000 {
+  animation-delay: 4s;
+}
+
+@keyframes blob {
+  0% {
+    transform: translate(0px, 0px) scale(1);
+  }
+  33% {
+    transform: translate(30px, -50px) scale(1.1);
+  }
+  66% {
+    transform: translate(-20px, 20px) scale(0.9);
+  }
+  100% {
+    transform: translate(0px, 0px) scale(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-blob {
+    animation: none;
+  }
+}
+
+/* Scrollbar — match brand so the track is not a bright “white bar” beside coloured sections */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgb(58 5 9 / 0.35);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgb(212 175 106 / 0.55);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgb(212 175 106 / 0.75);
+}
+
+/* Code block styles */
+pre {
+  overflow-x: auto;
+  padding: 1rem;
+  border-radius: 0.5rem;
+  background-color: #1e1e1e;
+  color: #d4d4d4;
+  font-family: 'Geist Mono', monospace;
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
+code {
+  font-family: 'Geist Mono', monospace;
+}
+
+/* Focus styles */
+*:focus-visible {
+  outline: 2px solid var(--brand-gold);
+  outline-offset: 2px;
+}
+
+/* Base styles */
+html {
+  color-scheme: light;
+  scroll-behavior: smooth;
+  /* Avoid horizontal scroll + cream “stripe” when any child is slightly wider than the viewport */
+  overflow-x: clip;
+  scrollbar-color: rgb(212 175 106 / 0.65) rgb(58 5 9 / 0.4);
+  scrollbar-width: thin;
+}
+
+body {
+  font-family: var(--font-geist-sans), system-ui, sans-serif;
+  color: var(--brand-maroon);
+  line-height: 1.5;
+  overflow-x: clip;
+}
+
+/* Prose styles for content */
+.prose h1 {
+  font-size: 2.25rem;
+  font-weight: 700;
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+  color: #111827;
+}
+
+.prose h2 {
+  font-size: 1.875rem;
+  font-weight: 700;
+  margin-top: 1.75rem;
+  margin-bottom: 0.75rem;
+  color: #111827;
+}
+
+.prose h3 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-top: 1.5rem;
+  margin-bottom: 0.75rem;
+  color: #111827;
+}
+
+.prose h4 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-top: 1.25rem;
+  margin-bottom: 0.5rem;
+  color: #111827;
+}
+
+.prose p {
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+}
+
+.prose a {
+  color: #4f46e5;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.prose a:hover {
+  color: #4338ca;
+}
+
+.prose ul, .prose ol {
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+  padding-left: 1.5rem;
+}
+
+.prose ul {
+  list-style-type: disc;
+}
+
+.prose ol {
+  list-style-type: decimal;
+}
+
+.prose li {
+  margin-top: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.prose blockquote {
+  border-left: 4px solid #e5e7eb;
+  padding-left: 1rem;
+  font-style: italic;
+  color: #4b5563;
+  margin-top: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.prose img {
+  margin-top: 1.5rem;
+  margin-bottom: 1.5rem;
+  border-radius: 0.5rem;
+}
+
+.prose table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.prose th, .prose td {
+  padding: 0.75rem;
+  border: 1px solid #e5e7eb;
+}
+
+.prose th {
+  background-color: #f9fafb;
+  font-weight: 600;
+}
+
+.prose tr:nth-child(even) {
+  background-color: #f9fafb;
+}

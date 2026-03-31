@@ -1,0 +1,27 @@
+<svg width="1200" height="1700" viewBox="0 0 1200 1700" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="1700" fill="#F7F2EA"/>
+  <rect x="54" y="54" width="1092" height="1592" rx="36" fill="#1F332A"/>
+  <text x="120" y="170" fill="#B28A52" font-family="Arial, sans-serif" font-size="28" letter-spacing="6">FOOD MENU PLACEHOLDER</text>
+  <text x="120" y="278" fill="#F4ECDE" font-family="Georgia, serif" font-size="88" font-weight="700">Restaurant Template</text>
+  <text x="120" y="344" fill="#F4ECDE" font-family="Arial, sans-serif" font-size="28">Replace this scan with the venue's real PDF or printed menu image.</text>
+  <rect x="120" y="424" width="960" height="1" fill="#F4ECDE" fill-opacity="0.2"/>
+  <text x="120" y="520" fill="#B28A52" font-family="Arial, sans-serif" font-size="24" letter-spacing="4">SMALL PLATES</text>
+  <text x="120" y="590" fill="#F4ECDE" font-family="Georgia, serif" font-size="42">House focaccia</text>
+  <text x="940" y="590" fill="#F4ECDE" font-family="Georgia, serif" font-size="42">£4.50</text>
+  <text x="120" y="632" fill="#F4ECDE" fill-opacity="0.75" font-family="Arial, sans-serif" font-size="22">Warm focaccia with olive oil and whipped butter</text>
+  <text x="120" y="730" fill="#F4ECDE" font-family="Georgia, serif" font-size="42">Burrata with tomatoes</text>
+  <text x="930" y="730" fill="#F4ECDE" font-family="Georgia, serif" font-size="42">£9.50</text>
+  <text x="120" y="772" fill="#F4ECDE" fill-opacity="0.75" font-family="Arial, sans-serif" font-size="22">Tomato dressing, basil, black pepper, toasted seeds</text>
+  <text x="120" y="900" fill="#B28A52" font-family="Arial, sans-serif" font-size="24" letter-spacing="4">MAINS</text>
+  <text x="120" y="970" fill="#F4ECDE" font-family="Georgia, serif" font-size="42">Charred lemon chicken</text>
+  <text x="920" y="970" fill="#F4ECDE" font-family="Georgia, serif" font-size="42">£17.50</text>
+  <text x="120" y="1012" fill="#F4ECDE" fill-opacity="0.75" font-family="Arial, sans-serif" font-size="22">Half chicken, rosemary potatoes, grilled greens, pan jus</text>
+  <text x="120" y="1110" fill="#F4ECDE" font-family="Georgia, serif" font-size="42">Braised short rib</text>
+  <text x="955" y="1110" fill="#F4ECDE" font-family="Georgia, serif" font-size="42">£19.50</text>
+  <text x="120" y="1152" fill="#F4ECDE" fill-opacity="0.75" font-family="Arial, sans-serif" font-size="22">Slow braised beef, celeriac mash, roast shallots</text>
+  <text x="120" y="1280" fill="#B28A52" font-family="Arial, sans-serif" font-size="24" letter-spacing="4">DESSERTS</text>
+  <text x="120" y="1350" fill="#F4ECDE" font-family="Georgia, serif" font-size="42">Olive oil cake</text>
+  <text x="957" y="1350" fill="#F4ECDE" font-family="Georgia, serif" font-size="42">£7.50</text>
+  <text x="120" y="1392" fill="#F4ECDE" fill-opacity="0.75" font-family="Arial, sans-serif" font-size="22">Citrus syrup, creme fraiche, toasted pistachio</text>
+  <text x="120" y="1548" fill="#F4ECDE" fill-opacity="0.72" font-family="Arial, sans-serif" font-size="22">Placeholder artwork only. Replace before launch.</text>
+</svg>

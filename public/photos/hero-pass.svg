@@ -1,0 +1,10 @@
+<svg width="1600" height="1200" viewBox="0 0 1600 1200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="1200" fill="#1F332A"/>
+  <circle cx="340" cy="360" r="240" fill="#587460"/>
+  <circle cx="1120" cy="810" r="300" fill="#30473A"/>
+  <rect x="448" y="170" width="720" height="780" rx="54" fill="#F7F2EA"/>
+  <ellipse cx="808" cy="536" rx="286" ry="196" fill="#EEE4D4"/>
+  <ellipse cx="808" cy="536" rx="214" ry="144" fill="#B28A52"/>
+  <ellipse cx="808" cy="536" rx="122" ry="84" fill="#587460"/>
+  <text x="542" y="898" fill="#1F332A" font-family="Georgia, serif" font-size="68" font-weight="700">Kitchen pass</text>
+</svg>
